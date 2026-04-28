@@ -1,0 +1,74 @@
+List 1 (IMG_0333.jpg)
+Pro každý druh vypište jeho česká jména a v kolika pavilonech mohou jeho exempláře bydlet (včetně případných nul), seřaďte dle počtu pavilonů.
+
+U pavilonů s nadprůměrnou rozlohou snižte rozlohu na 80 % původní hodnoty.
+
+U kolika druhů zvířat má latinské rodové jméno písmeno X/x uvnitř jména (tedy nesmí být na okraji – počáteční nebo koncové)?
+
+Pro cizí klíč IdPavilonu z tabulky Tdruh_Pavilon doplňte integritní omezení, aby se při smazání odkazovaného záznamu smazal i odkazující.
+
+Jakou celkovou rozlohu mají pavilony s osvětlením větším než 300?
+
+Vypište všechny sloupce pro výběh s pátou nejmenší rozlohou.
+
+Vypište id neprázdných pavilonů.
+
+List 2 (IMG_20250513_124641.jpg)
+Z tabulky Tvybeh vymažte výběh č. 35.
+
+Vytvořte příkaz(y), po jejichž provedení bude následující stav: v tabulce Texemplar přibyde sloupec "cas" datového typu timestamp, který bude NOT NULL. Sloupec naplníte aktuálním časovým razítkem.
+
+Najděte pavilon (stačí identifikátor), ve kterém může bydlet nejvíc druhů zvířat.
+
+Pro každý druh žijící v ZOO vypište jeho latinská jména a průměrné osvětlení pavilonů, v nichž jeho exempláře aktuálně bydlí.
+
+Vypište pavilony (všechny sloupce) a navíc ještě sloupec se slovem "lichy" nebo "sudy" (BEZ DIAKRITIKY) podle toho, zda má pavilon liché nebo sudé číslo (identifikátor). Sudé číslo = celé číslo beze zbytku dělitelné číslem 2. (může pomoci pojem „modulo“ v dokumentaci)
+
+Vypište průměr a směrodatnou odchylku rozlohy výběhů. Směrodatná odchylka se anglicky řekne standard deviation.
+
+Kolik druhů zvířat může bydlet ve výbězích č. 1 až 10?
+
+List 3 (20250506_082218.jpg)
+Kolik je exemplářů zvířat, jejichž latinské druhové jméno má tři písmena a uprostřed je E/e?
+
+Pro každý výběh vypište jeho číslo a kolik exemplářů zvířat v něm aktuálně bydlí (včetně případných nul), seřaďte dle čísla výběhu.
+
+Jaký je rozdíl mezi nejvyšší a nejnižší teplotou v pavilonech?
+
+K tabulce Texemplar přidejte sloupec Cas datového typu timestamp. Sloupec naplňte aktuálním datem a časem a učiňte jej not null.
+
+Vypište obě latinská jména zvířat, která mohou bydlet v pavilonech i ve výbězích.
+
+Smažte všechny exempláře zvířat, které nebydlí v pavilonech s id < 20.
+
+Vypište pavilony (všechny sloupce), které mají větší rozlohu než je nejmenší rozloha výběhu oploceného pletivem.
+
+List 4 (IMG_6148.jpg)
+U exemplářů zvířat upravte jejich druhová jména tak, aby bylo první písmeno velké.
+
+Vytvořte pohled PavilonyOsvetleni, který v prvním sloupci bude mít id pavilonu a v dalším sloupci slovo 'nizky' pro osvětlení mezi 0 a 50, slovo 'stredni' pro osvětlení mezi 50 a 200, a jinak slovo 'vysoky' (BEZ DIAKRITIKY).
+
+Vypište id výběhů, v nichž nemůže bydlet žádný zvířecí druh, jehož druhové latinské jméno je "canadensis".
+
+Vypište česká rodová jména, pro která existuje víc různých latinských rodových jmen.
+
+Kolik je druhů zvířat, jejichž latinské rodové jméno nekončí na "us"?
+
+Vypište pavilony (všechny sloupce), které mají menší rozlohu než nejmenší výběh.
+
+Kolik je výběhů oplocených betonem?
+
+List 5 (obr.jpg)
+Jakou průměrnou rozlohu mají výběhy oplocené dřevem?
+
+Kolik druhů zvířat má stejné rodové a druhové latinské jméno? (pozor na velká a malá písmena)
+
+Vypište id prázdných výběhů.
+
+Vypište všechny sloupce pro pavilon s největší rozlohou.
+
+Vypište první písmena latinských rodových jmen a u každého, kolikrát se vyskytuje v databázi druhů. Seřaďte podle abecedy.
+
+Ke sloupci rozloha v tabulce Tvybeh dodefinujte integritní omezení, že rozloha musí být menší než 8000 a patřičně upravte hodnoty ve sloupci.
+
+Smažte exempláře zvířat, jejichž latinské rodové jméno začíná i končí na A.
